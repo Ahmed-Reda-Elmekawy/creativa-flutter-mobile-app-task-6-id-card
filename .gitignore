@@ -1,16 +1,7 @@
-# Build and local tooling
 .dart_tool/
 .flutter-plugins*
-.pub-cache/
-.pub/
 build/
-coverage/
 .idea/
 *.iml
 .DS_Store
-android/local.properties
-ios/Flutter/Generated.xcconfig
-ios/Flutter/flutter_export_environment.sh
 card.local.json
-*.jks
-*.keystore

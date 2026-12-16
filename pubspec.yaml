@@ -1,5 +1,5 @@
-name: creativa_task_6
-description: Flutter Mobile App Development training exercise.
+name: creativa_flutter_tasks
+description: Three Flutter training assignments from Creativa Mansoura.
 publish_to: none
 version: 1.0.0+1
 environment:
@@ -7,5 +7,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
 flutter:
   uses-material-design: true
+  assets:
+    - assets/task6/
